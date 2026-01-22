@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thermodynamic Machine Diagrams - Interactive Learning</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <h1>Thermodynamic Machine Diagrams</h1>
+                <p>Interactive Learning for Physical Science Students</p>
+                <div class="learning-objective">
+                    <strong>LO7.1.8:</strong> Create machine diagrams and perform calculations from them
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="nav-tabs">
+            <button class="tab-button active" data-tab="tutorial">Tutorial</button>
+            <button class="tab-button" data-tab="practice">Practice</button>
+            <button class="tab-button" data-tab="builder">Free Build</button>
+            <button class="tab-button" data-tab="reference">Reference</button>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Tutorial Tab -->
+            <section id="tutorial-tab" class="tab-content active">
+                <div class="tutorial-container">
+                    <h2>Welcome to Thermodynamic Machine Diagrams</h2>
+                    <div class="tutorial-steps">
+                        <div class="step active" data-step="1">
+                            <h3>Step 1: Understanding Basic Components</h3>
+                            <p>Learn about the fundamental components of thermodynamic machines:</p>
+                            <ul>
+                                <li><strong>Heat Engines:</strong> Convert heat into work</li>
+                                <li><strong>Heat Pumps:</strong> Transfer heat from cold to hot reservoirs</li>
+                                <li><strong>Refrigerators:</strong> Remove heat from cold spaces</li>
+                                <li><strong>Thermal Reservoirs:</strong> Infinite heat capacity sources/sinks</li>
+                            </ul>
+                        </div>
+                        <div class="step" data-step="2">
+                            <h3>Step 2: Creating Your First Diagram</h3>
+                            <p>We'll build a simple heat engine step by step.</p>
+                        </div>
+                        <div class="step" data-step="3">
+                            <h3>Step 3: Performing Calculations</h3>
+                            <p>Learn to calculate efficiency, work output, and heat transfer.</p>
+                        </div>
+                    </div>
+                    <div class="tutorial-controls">
+                        <button id="prev-step" disabled>Previous</button>
+                        <button id="next-step">Next</button>
+                        <button id="start-practice">Start Practice</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Practice Tab -->
+            <section id="practice-tab" class="tab-content">
+                <div class="practice-container">
+                    <h2>Practice Scenarios</h2>
+                    <div class="scenario-grid">
+                        <div class="scenario-card" data-scenario="heat-engine">
+                            <h3>Heat Engine Analysis</h3>
+                            <p>Design and analyze a heat engine operating between two thermal reservoirs.</p>
+                            <button class="start-scenario">Start Scenario</button>
+                        </div>
+                        <div class="scenario-card" data-scenario="refrigerator">
+                            <h3>Refrigerator System</h3>
+                            <p>Build a refrigerator and calculate its coefficient of performance.</p>
+                            <button class="start-scenario">Start Scenario</button>
+                        </div>
+                        <div class="scenario-card" data-scenario="heat-pump">
+                            <h3>Heat Pump Design</h3>
+                            <p>Create an efficient heat pump system for home heating.</p>
+                            <button class="start-scenario">Start Scenario</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Builder Tab -->
+            <section id="builder-tab" class="tab-content">
+                <div class="builder-container">
+                    <!-- Component Palette -->
+                    <div class="component-palette">
+                        <h3>Components</h3>
+                        <div class="component-grid">
+                            <div class="component-item" draggable="true" data-type="heat-engine">
+                                <div class="component-icon heat-engine-icon"></div>
+                                <span>Heat Engine</span>
+                            </div>
+                            <div class="component-item" draggable="true" data-type="heat-pump">
+                                <div class="component-icon heat-pump-icon"></div>
+                                <span>Heat Pump</span>
+                            </div>
+                            <div class="component-item" draggable="true" data-type="refrigerator">
+                                <div class="component-icon refrigerator-icon"></div>
+                                <span>Refrigerator</span>
+                            </div>
+                            <div class="component-item" draggable="true" data-type="hot-reservoir">
+                                <div class="component-icon hot-reservoir-icon"></div>
+                                <span>Hot Reservoir</span>
+                            </div>
+                            <div class="component-item" draggable="true" data-type="cold-reservoir">
+                                <div class="component-icon cold-reservoir-icon"></div>
+                                <span>Cold Reservoir</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Canvas Area -->
+                    <div class="canvas-container">
+                        <div class="canvas-toolbar">
+                            <button id="clear-canvas">Clear Canvas</button>
+                            <button id="save-diagram">Save Diagram</button>
+                            <button id="validate-diagram">Validate</button>
+                        </div>
+                        <div id="diagram-canvas" class="diagram-canvas">
+                            <div class="canvas-background">
+                                <p class="canvas-hint">Drag components here to build your thermodynamic machine</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Properties Panel -->
+                    <div class="properties-panel">
+                        <h3>Properties</h3>
+                        <div id="properties-content">
+                            <p>Select a component to view and edit its properties.</p>
+                        </div>
+                        <div class="calculations-section">
+                            <h4>Calculations</h4>
+                            <div id="calculation-results"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Reference Tab -->
+            <section id="reference-tab" class="tab-content">
+                <div class="reference-container">
+                    <h2>Thermodynamic Formulas & Concepts</h2>
+                    <div class="reference-grid">
+                        <div class="reference-card">
+                            <h3>Heat Engine Efficiency</h3>
+                            <div class="formula">η = W/Q<sub>h</sub> = 1 - Q<sub>c</sub>/Q<sub>h</sub></div>
+                            <p>Where W is work output, Q<sub>h</sub> is heat input from hot reservoir, Q<sub>c</sub> is heat rejected to cold reservoir.</p>
+                        </div>
+                        <div class="reference-card">
+                            <h3>Coefficient of Performance (Refrigerator)</h3>
+                            <div class="formula">COP<sub>R</sub> = Q<sub>c</sub>/W</div>
+                            <p>Ratio of heat removed from cold reservoir to work input.</p>
+                        </div>
+                        <div class="reference-card">
+                            <h3>Coefficient of Performance (Heat Pump)</h3>
+                            <div class="formula">COP<sub>HP</sub> = Q<sub>h</sub>/W</div>
+                            <p>Ratio of heat delivered to hot reservoir to work input.</p>
+                        </div>
+                        <div class="reference-card">
+                            <h3>Carnot Efficiency</h3>
+                            <div class="formula">η<sub>Carnot</sub> = 1 - T<sub>c</sub>/T<sub>h</sub></div>
+                            <p>Maximum theoretical efficiency for a heat engine operating between two thermal reservoirs.</p>
+                        </div>
+                        <div class="reference-card">
+                            <h3>First Law of Thermodynamics</h3>
+                            <div class="formula">ΔU = Q - W</div>
+                            <p>Change in internal energy equals heat added minus work done by the system.</p>
+                        </div>
+                        <div class="reference-card">
+                            <h3>Energy Conservation</h3>
+                            <div class="formula">Q<sub>h</sub> = Q<sub>c</sub> + W</div>
+                            <p>For any thermodynamic cycle, energy input equals energy output.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
