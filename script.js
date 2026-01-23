@@ -206,7 +206,7 @@ function initializeCanvas() {
 
     const polygon = document.createElementNS('http://www.w3.org/2000/svg', 'polygon');
     polygon.setAttribute('points', '0 0, 10 3.5, 0 7');
-    polygon.setAttribute('fill', '#667eea');
+    polygon.setAttribute('fill', '#1d2757');
 
     marker.appendChild(polygon);
     defs.appendChild(marker);
@@ -314,7 +314,7 @@ function updatePropertiesPanel(componentData) {
     html += `
         </div>
         <button onclick="updateComponentProperties()" class="update-properties-btn" 
-                style="margin-top: 1rem; padding: 0.5rem 1rem; background: #667eea; color: white; 
+                style="margin-top: 1rem; padding: 0.5rem 1rem; background: #1d2757; color: white; 
                        border: none; border-radius: 6px; cursor: pointer;">
             Update Properties
         </button>
@@ -705,7 +705,7 @@ function showMessage(message, type = 'info') {
             messageDiv.style.background = '#e53e3e';
             break;
         default:
-            messageDiv.style.background = '#667eea';
+            messageDiv.style.background = '#1d2757';
     }
 
     document.body.appendChild(messageDiv);

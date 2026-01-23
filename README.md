@@ -2,6 +2,8 @@
 
 An interactive web application for physical science students to learn about thermodynamic machine diagrams and perform calculations.
 
+*Designed with Texas State Technical College branding and educational standards.*
+
 ## Learning Objective
 **LO7.1.8**: Create machine diagrams and perform calculations from them
 

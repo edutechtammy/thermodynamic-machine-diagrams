@@ -7,7 +7,7 @@
 
 body {
     font-family: 'Inter', sans-serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #1d2757 0%, #d13138 100%);
     min-height: 100vh;
     color: #333;
 }
@@ -47,7 +47,7 @@ body {
 }
 
 .learning-objective {
-    background: linear-gradient(45deg, #667eea, #764ba2);
+    background: linear-gradient(45deg, #1d2757, #d13138);
     color: white;
     padding: 0.75rem 1.5rem;
     border-radius: 25px;
@@ -82,8 +82,8 @@ body {
 }
 
 .tab-button.active {
-    color: #667eea;
-    border-bottom-color: #667eea;
+    color: #1d2757;
+    border-bottom-color: #1d2757;
     background: #f7fafc;
 }
 
@@ -125,7 +125,7 @@ body {
     padding: 2rem;
     background: #f7fafc;
     border-radius: 10px;
-    border-left: 5px solid #667eea;
+    border-left: 5px solid #1d2757;
 }
 
 .step.active {
@@ -165,13 +165,13 @@ body {
 
 #prev-step,
 #next-step {
-    background: #667eea;
+    background: #1d2757;
     color: white;
 }
 
 #prev-step:hover:not(:disabled),
 #next-step:hover {
-    background: #5a67d8;
+    background: #2d3768;
 }
 
 #prev-step:disabled {
@@ -214,7 +214,7 @@ body {
 .scenario-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
-    border-color: #667eea;
+    border-color: #1d2757;
 }
 
 .scenario-card h3 {
@@ -230,7 +230,7 @@ body {
 }
 
 .start-scenario {
-    background: #667eea;
+    background: #1d2757;
     color: white;
     border: none;
     padding: 0.75rem 1.5rem;
@@ -241,7 +241,7 @@ body {
 }
 
 .start-scenario:hover {
-    background: #5a67d8;
+    background: #2d3768;
 }
 
 /* Builder Styles */
@@ -281,7 +281,7 @@ body {
 }
 
 .component-item:hover {
-    border-color: #667eea;
+    border-color: #1d2757;
     transform: scale(1.05);
 }
 
@@ -297,11 +297,11 @@ body {
 }
 
 .heat-engine-icon {
-    background: linear-gradient(45deg, #f56565, #ed8936);
+    background: linear-gradient(45deg, #d13138, #ed8936);
 }
 
 .heat-pump-icon {
-    background: linear-gradient(45deg, #4299e1, #3182ce);
+    background: linear-gradient(45deg, #1d2757, #3182ce);
 }
 
 .refrigerator-icon {
@@ -365,12 +365,12 @@ body {
 }
 
 #validate-diagram {
-    background: #bee3f8;
-    color: #2c5282;
+    background: #e8eaf6;
+    color: #1d2757;
 }
 
 #validate-diagram:hover {
-    background: #90cdf4;
+    background: #d1d5db;
 }
 
 .diagram-canvas {
@@ -437,7 +437,7 @@ body {
     background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
     padding: 1.5rem;
     border-radius: 15px;
-    border-left: 5px solid #667eea;
+    border-left: 5px solid #1d2757;
     transition: transform 0.3s ease;
 }
 
@@ -457,7 +457,7 @@ body {
     border-radius: 8px;
     font-family: 'Courier New', monospace;
     font-size: 1.1rem;
-    color: #667eea;
+    color: #1d2757;
     font-weight: 600;
     margin-bottom: 1rem;
     text-align: center;
@@ -587,13 +587,13 @@ body {
 }
 
 .canvas-component:hover {
-    border-color: #667eea;
+    border-color: #1d2757;
     transform: scale(1.05);
 }
 
 .canvas-component.selected {
-    border-color: #667eea;
-    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.3);
+    border-color: #1d2757;
+    box-shadow: 0 0 0 3px rgba(29, 39, 87, 0.3);
 }
 
 .canvas-component .component-icon {
@@ -614,7 +614,7 @@ body {
 }
 
 .connection-arrow {
-    stroke: #667eea;
+    stroke: #1d2757;
     stroke-width: 2;
     fill: none;
     marker-end: url(#arrowhead);
@@ -648,7 +648,7 @@ body {
 
 .form-group input:focus {
     outline: none;
-    border-color: #667eea;
+    border-color: #1d2757;
 }
 
 .calculation-result {
