@@ -169,9 +169,17 @@ body {
     color: white;
 }
 
+#next-step {
+    background: #d13138;
+}
+
 #prev-step:hover:not(:disabled),
 #next-step:hover {
     background: #2d3768;
+}
+
+#next-step:hover {
+    background: #b8202a;
 }
 
 #prev-step:disabled {

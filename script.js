@@ -137,16 +137,22 @@ function updateTutorialStep() {
     // Update navigation buttons
     const prevBtn = document.getElementById('prev-step');
     const nextBtn = document.getElementById('next-step');
-
-    prevBtn.disabled = appState.currentTutorialStep === 1;
+    
+    // Hide Previous button on first step, show it on others
+    if (appState.currentTutorialStep === 1) {
+        prevBtn.style.display = 'none';
+    } else {
+        prevBtn.style.display = 'inline-block';
+        prevBtn.disabled = false;
+    }
+    
+    // Hide Next button on last step
     nextBtn.style.display = appState.currentTutorialStep === 3 ? 'none' : 'inline-block';
 
     // Show start practice button on last step
     const startPracticeBtn = document.getElementById('start-practice');
     startPracticeBtn.style.display = appState.currentTutorialStep === 3 ? 'inline-block' : 'none';
-}
-
-// Drag and Drop System
+}// Drag and Drop System
 function initializeDragAndDrop() {
     const componentItems = document.querySelectorAll('.component-item');
     const canvas = document.getElementById('diagram-canvas');
