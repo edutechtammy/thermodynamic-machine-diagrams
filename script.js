@@ -137,7 +137,7 @@ function updateTutorialStep() {
     // Update navigation buttons
     const prevBtn = document.getElementById('prev-step');
     const nextBtn = document.getElementById('next-step');
-    
+
     // Hide Previous button on first step, show it on others
     if (appState.currentTutorialStep === 1) {
         prevBtn.style.display = 'none';
@@ -145,7 +145,7 @@ function updateTutorialStep() {
         prevBtn.style.display = 'inline-block';
         prevBtn.disabled = false;
     }
-    
+
     // Hide Next button on last step
     nextBtn.style.display = appState.currentTutorialStep === 3 ? 'none' : 'inline-block';
 
