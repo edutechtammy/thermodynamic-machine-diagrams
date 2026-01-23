@@ -314,7 +314,7 @@ function updatePropertiesPanel(componentData) {
     html += `
         </div>
         <button onclick="updateComponentProperties()" class="update-properties-btn" 
-                style="margin-top: 1rem; padding: 0.5rem 1rem; background: #1d2757; color: white; 
+                style="margin-top: 1rem; padding: 0.5rem 1rem; background: #d13138; color: white; 
                        border: none; border-radius: 6px; cursor: pointer;">
             Update Properties
         </button>

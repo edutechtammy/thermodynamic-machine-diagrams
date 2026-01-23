@@ -7,7 +7,7 @@
 
 body {
     font-family: 'Inter', sans-serif;
-    background: linear-gradient(135deg, #1d2757 0%, #d13138 100%);
+    background: #1d2757;
     min-height: 100vh;
     color: #333;
 }
@@ -47,7 +47,7 @@ body {
 }
 
 .learning-objective {
-    background: linear-gradient(45deg, #1d2757, #d13138);
+    background: #d13138;
     color: white;
     padding: 0.75rem 1.5rem;
     border-radius: 25px;
@@ -181,12 +181,12 @@ body {
 }
 
 #start-practice {
-    background: #48bb78;
+    background: #d13138;
     color: white;
 }
 
 #start-practice:hover {
-    background: #38a169;
+    background: #b8202a;
 }
 
 /* Practice Styles */
@@ -230,7 +230,7 @@ body {
 }
 
 .start-scenario {
-    background: #1d2757;
+    background: #d13138;
     color: white;
     border: none;
     padding: 0.75rem 1.5rem;
@@ -241,7 +241,7 @@ body {
 }
 
 .start-scenario:hover {
-    background: #2d3768;
+    background: #b8202a;
 }
 
 /* Builder Styles */
@@ -297,7 +297,7 @@ body {
 }
 
 .heat-engine-icon {
-    background: linear-gradient(45deg, #d13138, #ed8936);
+    background: #d13138;
 }
 
 .heat-pump-icon {
@@ -305,11 +305,11 @@ body {
 }
 
 .refrigerator-icon {
-    background: linear-gradient(45deg, #48bb78, #38a169);
+    background: #d13138;
 }
 
 .hot-reservoir-icon {
-    background: linear-gradient(45deg, #f6ad55, #ed8936);
+    background: #d13138;
 }
 
 .cold-reservoir-icon {
